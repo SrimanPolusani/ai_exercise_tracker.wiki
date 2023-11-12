@@ -1,5 +1,5 @@
 # Description
-This project takes a sentence described by the user about him/her exercise as input and requests a natural language processing artificial intelligence algorithm to convert the sentence into useful data. It prints the output about calaries burned by the user in the terminal and uploads the data in a google sheet using gspread module and Google APIs
+This project takes a sentence described by the user about him/her exercise as input and requests a natural language processing algorithm to convert the sentence into useful data. It prints the output about calaries burned by the user in the terminal and uploads the data in the google sheets using gspread module and Google APIs
 
 # Tools Used
 * APIs & Modules: Requests, Gspread and Nutritionix.com 
